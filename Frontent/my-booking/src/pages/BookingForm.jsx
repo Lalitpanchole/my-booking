@@ -12,7 +12,7 @@ export default function AdminBookings() {
 
   const fetchBookings = async () => {
     try {
-      const res = await axios.get("http://localhost:5000/api/bookings/all");
+      const res = await axios.get("https://my-booking-backend-lnn3.onrender.com/api/bookings/all");
       setBookings(res.data);
     } catch (err) {
       setError("Failed to load bookings");
@@ -23,7 +23,7 @@ export default function AdminBookings() {
 
   const updateStatus = async (id, status) => {
     try {
-      await axios.patch(`http://localhost:5000/api/bookings/${id}/status`, { status });
+      await axios.patch(`https://my-booking-backend-lnn3.onrender.com/api/bookings/${id}/status`, { status });
       // update frontend state
       setBookings((prev) =>
         prev.map((b) => (b._id === id ? { ...b, status } : b))
