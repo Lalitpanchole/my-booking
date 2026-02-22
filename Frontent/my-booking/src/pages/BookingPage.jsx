@@ -52,7 +52,7 @@ export default function BookingPage() {
       setLoading(true);
       setError("");
 
-      await axios.post("http://localhost:5000/api/bookings", {
+      await axios.post("https://my-booking-backend-lnn3.onrender.com/api/bookings", {
         expertId,
         name,
         email,
