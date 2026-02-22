@@ -11,7 +11,7 @@ export default function ExpertDetails() {
   useEffect(() => {
     const fetchExpert = async () => {
       try {
-        const res = await axios.get(`http://localhost:5000/api/experts/${id}`);
+        const res = await axios.get(`https://my-booking-backend-lnn3.onrender.com/api/experts/${id}`);
         setExpert(res.data);
       } catch (err) {
         console.error(err);
