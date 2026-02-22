@@ -11,7 +11,7 @@ export default function Experts() {
   const fetchExperts = async () => {
     try {
       setLoading(true);
-      const res = await axios.get("http://localhost:5000/api/experts", {
+      const res = await axios.get("https://my-booking-backend-lnn3.onrender.com/api/experts", {
         params: { search, category },
       });
       setExperts(res.data);
